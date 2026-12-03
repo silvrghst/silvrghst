@@ -1,6 +1,6 @@
 <img width="2048" alt="image" src="https://github.com/user-attachments/assets/60d25784-aab9-49aa-bd12-1ded86bb0a1d" />
 <div align="center">
-<img src="https://github.com/user-attachments/assets/7393f872-7288-44bf-b646-d3c0f1a490af" height="400" width="400" align="left" alt="meow">
+<img src="https://github.com/user-attachments/assets/7393f872-7288-44bf-b646-d3c0f1a490af" height="400" width="300" align="left" alt="meow">
 <br>
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Metamorphous&color=838383&width=435&lines=Press+my+lips+to+the+reed;Brass+melodies+sing%2C;That+the+ruler+is+known%3A;The+queen+of+vain+vanity;Mesmerize+me++I+dare+you+to+try;Hypnotize+me%2C+with+Medusa's+green+eyes." alt="Typing SVG" /></a>
 <br>
