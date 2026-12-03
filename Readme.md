@@ -9,7 +9,7 @@
       <td>
         <br>
         <div align="right">
-Vinny ⠀ㅤ or Puzzles ㅤㅤ<br>
+Vinny ⠀ㅤ orㅤㅤ Puzzlesㅤㅤㅤㅤ<br>
 Omnisexual AceFlux / ㅤㅤAgenderFlux <br>
 ItㅤㅤㅤItsㅤㅤㅤ / ㅤㅤRotsㅤㅤㅤRotself <br>
  <details>ㅤ
